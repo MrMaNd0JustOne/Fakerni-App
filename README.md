@@ -1,8 +1,6 @@
 # تطبيق فكرني (Fakerni)
 
-<p align="center">
-  <img src="assets/images/logo.png" width="140" alt="Fakerni Logo" />
-</p>
+![Fakerni Logo](assets/images/logo-readme.png)
 
 تطبيق أندرويد (Flutter) مصمم خصيصاً لإدارة **بيانات العملاء**، **طلبات صيانة العملاء**، **المواعيد والتذكيرات**، **المفكرة**، وحفظ **السكرين شوت والصور** مع دعم كامل للعمل **أونلاين وأوفلاين** والربط المباشر مع **Kabbani Furniture CRM**.
 
