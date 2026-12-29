@@ -6,8 +6,10 @@
 
 تطبيق أندرويد (Flutter) مصمم خصيصاً لإدارة **بيانات العملاء**، **طلبات صيانة العملاء**، **المواعيد والتذكيرات**، **المفكرة**، وحفظ **السكرين شوت والصور** مع دعم كامل للعمل **أونلاين وأوفلاين** والربط المباشر مع **Kabbani Furniture CRM**.
 
-## التحميل
-حمّل أحدث نسخة `Fakerni-v1.0.0.apk` من قسم **[Releases](https://github.com/MrMaNd0JustOne/fakerni-app/releases/latest)**.
+## التحميل المباشر
+- **[اضغط هنا لتحميل ملف التطبيق Fakerni-v1.0.0.apk (42 MB)](https://github.com/MrMaNd0JustOne/fakerni-app/raw/main/releases/Fakerni-v1.0.0.apk)**
+- أو افتح صفحة الملف واضغط **Download raw file**: [releases/Fakerni-v1.0.0.apk](https://github.com/MrMaNd0JustOne/fakerni-app/blob/main/releases/Fakerni-v1.0.0.apk)
+- بصمة التحقق `SHA-256`: `68f844080b1e1d5e0ebb7a2f4e7febbbd7513e42ea62a6f4cb8b8c226b750d20`
 
 ## أهم المميزات
 - **المواعيد والتذكيرات:** إشعارات محلية مع اختيار وقت التنبيه المسبق وعرض السكرين شوت داخل الإشعار (`BigPictureStyle`).
